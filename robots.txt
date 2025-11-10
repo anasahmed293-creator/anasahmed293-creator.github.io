@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://anasahmed293-creator.github.io/sitemap.xml
